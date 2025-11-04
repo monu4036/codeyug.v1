@@ -1,8 +1,7 @@
 "use client"
 
 import { useState, useEffect } from "react"
-import { LeLoLogo } from "./lelo-logo"
-import { Button } from "./ui/button"
+import { CodeYugLogo } from "./codeyug-logo"
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -46,53 +45,43 @@ export function Header() {
         `}
       >
         <div className="transform transition-transform duration-200 hover:scale-105">
-          <LeLoLogo />
+          <CodeYugLogo />
         </div>
 
         <nav className="hidden md:flex items-center gap-6">
           <a
             href="#features"
             className="relative text-foreground/80 hover:text-foreground transition-all duration-300 group px-3 py-1 rounded-lg hover:bg-foreground/5 transform hover:scale-110 hover:rotate-1 hover:skew-x-1"
+            aria-label="Navigate to Features section"
           >
             Features
             <span className="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-primary transition-all duration-200 group-hover:w-4"></span>
           </a>
           <a
-            href="#pricing"
+            href="#testimonials"
             className="relative text-foreground/80 hover:text-foreground transition-all duration-300 group px-3 py-1 rounded-lg hover:bg-foreground/5 transform hover:scale-110 hover:-rotate-1 hover:-skew-x-1"
+            aria-label="Navigate to Testimonials section"
           >
-            Pricing
+            Testimonials
             <span className="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-primary transition-all duration-200 group-hover:w-4"></span>
           </a>
           <a
             href="#about"
             className="relative text-foreground/80 hover:text-foreground transition-all duration-300 group px-3 py-1 rounded-lg hover:bg-foreground/5 transform hover:scale-110 hover:rotate-1 hover:skew-x-1"
+            aria-label="Navigate to About Us section"
           >
-            About
+            About Us
+            <span className="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-primary transition-all duration-200 group-hover:w-4"></span>
           </a>
           <a
-            href="#about"
+            href="#contact"
             className="relative text-foreground/80 hover:text-foreground transition-all duration-300 group px-3 py-1 rounded-lg hover:bg-foreground/5 transform hover:scale-110 hover:-rotate-1 hover:-skew-x-1"
+            aria-label="Navigate to Contact Us section"
           >
-            Testimonials
+            Contact Us
+            <span className="absolute -bottom-1 left-1/2 transform -translate-x-1/2 w-0 h-0.5 bg-primary transition-all duration-200 group-hover:w-4"></span>
           </a>
         </nav>
-
-        <div className="flex items-center gap-3">
-          <Button
-            variant="ghost"
-            size="sm"
-            className="text-foreground/80 hover:text-foreground hover:bg-foreground/10 transition-all duration-200 rounded-xl"
-          >
-            Sign In
-          </Button>
-          <Button
-            size="sm"
-            className="bg-primary hover:bg-primary/90 text-primary-foreground transform transition-all duration-200 hover:scale-105 hover:shadow-lg rounded-xl"
-          >
-            Get Started
-          </Button>
-        </div>
       </div>
     </header>
   )
